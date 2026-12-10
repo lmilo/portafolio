@@ -29,7 +29,7 @@ export type AppLegal = {
   /** El segmento de la ruta: /legal/<slug>/privacidad */
   slug: string
   vigencia: string
-  repo: string
+  repo?: string
   /** Una línea sobre qué es la app, para el índice. */
   quees: string
 }
@@ -39,7 +39,6 @@ export const APPS_LEGALES: AppLegal[] = [
     nombre: 'Recargo',
     slug: 'recargo',
     vigencia: '30 de agosto de 2026',
-    repo: 'https://github.com/lmilo/recargo',
     quees: 'Cuenta las horas nocturnas, dominicales y extras de un trabajador por turnos, y dice cuánto valen.'
   },
   {

@@ -22,7 +22,7 @@ import { CORREO_LEGAL } from './legal'
 
 export const VIGENCIA_RECARGO = '8 de noviembre de 2026'
 export const CORREO_RECARGO = CORREO_LEGAL
-export const REPO_RECARGO = 'https://github.com/lmilo/recargo'
+// Repo privado: no se enlaza desde las páginas legales (decisión 2026-12-10).
 
 // `SeccionLegal` vive en `./legal` desde que llegó la segunda app. NO se reexporta:
 // con los auto-imports de Nuxt, el mismo tipo en dos módulos hace que uno gane en
@@ -116,7 +116,7 @@ export const PRIVACIDAD_RECARGO: SeccionLegal[] = [
   {
     titulo: 'Cambios a esta política',
     parrafos: [
-      'Si cambia, cambia la fecha de vigencia y queda en el historial del repositorio, que es público. Un cambio que afecte lo que la app hace con los datos se avisa dentro de la app y obliga a aceptarlo de nuevo.'
+      'Si cambia, cambia la fecha de vigencia y queda registrada en esta página. Un cambio que afecte lo que la app hace con los datos se avisa dentro de la app y obliga a aceptarlo de nuevo.'
     ]
   }
 ]

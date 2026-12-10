@@ -45,7 +45,7 @@ Netlify ejecuta `pnpm build` (ver `netlify.toml`). No uses `pnpm generate`: no e
 
 ## Licencia
 
-Código bajo MIT (ver `LICENSE`).
+Código bajo MIT (ver `LICENSE`). Textos, capturas y demás contenido editorial: todos los derechos reservados.
 
 <details>
 <summary>English summary</summary>
@@ -62,5 +62,5 @@ Bilingual (ES/EN) portfolio of Camilo Rincón: seven case studies of production 
 
 **Deploy:** Netlify with `pnpm build` (not `generate`, which would drop the contact function).
 
-Code is MIT-licensed.
+Code is MIT-licensed; text, screenshots and other editorial content are all rights reserved.
 </details>

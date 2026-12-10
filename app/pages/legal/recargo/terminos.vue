@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { REPO_RECARGO, TERMINOS_RECARGO, VIGENCIA_RECARGO } from '~/utils/legalRecargo'
+import { TERMINOS_RECARGO, VIGENCIA_RECARGO } from '~/utils/legalRecargo'
 
 useSeoMeta({
   title: 'Recargo — Términos de uso',
@@ -15,6 +15,5 @@ useSeoMeta({
     entrada="Hasta dónde llega esta cuenta y hasta dónde no. Lo que importa está en los tres primeros puntos."
     :secciones="TERMINOS_RECARGO"
     :vigencia="VIGENCIA_RECARGO"
-    :repo="REPO_RECARGO"
   />
 </template>

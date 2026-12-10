@@ -21,7 +21,7 @@ const props = defineProps<{
   entrada: string
   secciones: SeccionLegal[]
   vigencia: string
-  repo: string
+  repo?: string
 }>()
 
 const { locale } = useI18n()
@@ -91,7 +91,7 @@ const secciones = computed(() => props.secciones.map((s) => ({ ...s, bloques: bl
         <p class="medida-ancha mt-4 text-tinta-media">
           <a class="mono font-bold underline" :href="`mailto:${CORREO_LEGAL}`">{{ CORREO_LEGAL }}</a>
         </p>
-        <p class="medida-ancha mt-3 text-sm text-tinta-tenue">
+        <p v-if="repo" class="medida-ancha mt-3 text-sm text-tinta-tenue">
           El texto completo también vive versionado en
           <a class="mono font-bold underline" :href="repo" target="_blank" rel="noopener noreferrer">
             el repositorio del proyecto</a>, donde cada cambio queda con su fecha.
