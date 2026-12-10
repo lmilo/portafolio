@@ -9,3 +9,7 @@ node_modules
 .output
 public/capturas/_prueba*
 .vercel
+
+# Runbook local de la skill napkin, no compartir
+.claude/napkin.md
+.playwright-mcp/

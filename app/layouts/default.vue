@@ -11,7 +11,8 @@ const enlaces = computed(() => [
 </script>
 
 <template>
-  <div class="flex min-h-dvh flex-col bg-fondo text-tinta">
+  <!-- overflow-x-clip: el halo de Mockup (-inset-x-6) se salía 4 px a 375 px; clip no rompe el header sticky -->
+  <div class="flex min-h-dvh flex-col overflow-x-clip bg-fondo text-tinta">
     <a
       href="#contenido"
       class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4

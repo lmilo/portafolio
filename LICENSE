@@ -1,0 +1,20 @@
+MIT License (código fuente)
+
+Copyright (c) 2026 Camilo Rincón
+
+Se concede permiso, sin cargo, a cualquier persona que obtenga una copia de este
+software y de sus archivos de documentación (el "Software") para tratar el Software
+sin restricción, incluidos los derechos de usar, copiar, modificar, fusionar,
+publicar, distribuir, sublicenciar y/o vender copias del Software, bajo las
+siguientes condiciones:
+
+El aviso de copyright anterior y este aviso de permiso se incluirán en todas las
+copias o partes sustanciales del Software.
+
+EL SOFTWARE SE ENTREGA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA,
+INCLUIDAS, ENTRE OTRAS, LAS GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN FIN
+PARTICULAR Y NO INFRACCIÓN. EN NINGÚN CASO LOS AUTORES SERÁN RESPONSABLES POR
+RECLAMACIÓN, DAÑO U OTRA RESPONSABILIDAD DERIVADA DEL SOFTWARE O DE SU USO.
+
+Alcance: esta licencia cubre el código. Los textos de los casos y las imágenes de
+`public/` no están incluidos en ella.
