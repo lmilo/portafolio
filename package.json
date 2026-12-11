@@ -16,25 +16,25 @@
     "verificar:paginas": "node scripts/verificar-paginas.mjs"
   },
   "dependencies": {
-    "@nuxt/content": "^3.15.2",
+    "@nuxt/content": "^3.17.0",
     "@nuxt/fonts": "^0.14.0",
-    "@nuxt/image": "^2.1.0",
-    "@nuxtjs/color-mode": "^4.0.1",
-    "@nuxtjs/i18n": "^10.6.0",
-    "@nuxtjs/seo": "^5.3.14",
-    "nodemailer": "^9.0.5",
-    "nuxt": "^4.5.2",
-    "vue": "^3.5.41",
-    "vue-router": "^5.2.0",
-    "zod": "^4.4.3"
+    "@nuxt/image": "^2.2.1",
+    "@nuxtjs/color-mode": "^4.2.0",
+    "@nuxtjs/i18n": "^10.8.0",
+    "@nuxtjs/seo": "^5.3.16",
+    "nodemailer": "^9.1.1",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/nodemailer": "^8.0.1",
-    "better-sqlite3": "^13.0.3",
-    "tailwindcss": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/nodemailer": "^8.0.2",
+    "better-sqlite3": "^13.2.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",
-    "vue-tsc": "^3.3.11"
+    "vue-tsc": "^3.4.1"
   },
   "packageManager": "pnpm@11.3.0"
 }
