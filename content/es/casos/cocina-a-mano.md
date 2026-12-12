@@ -18,7 +18,10 @@ stack:
   - Cloudflare Workers
   - Gemini
   - EAS Build
-enlaces: []
+enlaces:
+  - etiqueta: Ver código
+    url: https://github.com/lmilo/CocinaMano
+    tipo: codigo
 ---
 
 La app se usa **de pie en la cocina, con el mercado en la mano**. Ese es un lugar de

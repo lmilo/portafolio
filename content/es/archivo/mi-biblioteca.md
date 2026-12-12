@@ -8,4 +8,7 @@ enlaces:
   - etiqueta: Abrir
     url: https://biblioteca-digital-dusky.vercel.app
     tipo: vivo
+  - etiqueta: Ver código
+    url: https://github.com/lmilo/biblioteca
+    tipo: codigo
 ---

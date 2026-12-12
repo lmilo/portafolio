@@ -4,5 +4,8 @@ resumen: "Inventario, punto de venta y facturación para pequeñas empresas. Imp
 orden: 7
 estado: desarrollo
 stack: [FastAPI, SQLAlchemy, Nuxt 3, Chart.js, WeasyPrint, Docker]
-enlaces: []
+enlaces:
+  - etiqueta: Ver código
+    url: https://github.com/lmilo/StockMaster
+    tipo: codigo
 ---

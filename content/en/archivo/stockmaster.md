@@ -4,5 +4,8 @@ resumen: "Inventory, point of sale and invoicing for small businesses. Bulk CSV 
 orden: 7
 estado: desarrollo
 stack: [FastAPI, SQLAlchemy, Nuxt 3, Chart.js, WeasyPrint, Docker]
-enlaces: []
+enlaces:
+  - etiqueta: View code
+    url: https://github.com/lmilo/StockMaster
+    tipo: codigo
 ---

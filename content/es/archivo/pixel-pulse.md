@@ -8,4 +8,7 @@ enlaces:
   - etiqueta: Jugar
     url: https://arcade-xi-sable.vercel.app
     tipo: vivo
+  - etiqueta: Ver código
+    url: https://github.com/lmilo/arcade
+    tipo: codigo
 ---

@@ -4,5 +4,8 @@ resumen: "A wellbeing app aimed at Latin America: food, weight, exercise and hyd
 orden: 6
 estado: desarrollo
 stack: [Django, DRF, React, Vite, PostgreSQL, PWA, Docker]
-enlaces: []
+enlaces:
+  - etiqueta: View code
+    url: https://github.com/lmilo/latido
+    tipo: codigo
 ---

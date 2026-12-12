@@ -4,5 +4,8 @@ resumen: "API tipo Linktree — perfil público con slug propio, enlaces con est
 orden: 5
 estado: desarrollo
 stack: [Django, Django REST Framework, JWT, SQLite]
-enlaces: []
+enlaces:
+  - etiqueta: Ver código
+    url: https://github.com/lmilo/LinkForge
+    tipo: codigo
 ---
