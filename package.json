@@ -13,7 +13,8 @@
     "verificar:enlaces": "node scripts/verificar-enlaces.mjs",
     "verificar:contraste": "python3 scripts/contraste.py",
     "verificar:contenido": "node scripts/verificar-contenido.mjs",
-    "verificar:paginas": "node scripts/verificar-paginas.mjs"
+    "verificar:paginas": "node scripts/verificar-paginas.mjs",
+    "probar:contacto": "node scripts/probar-contacto.mjs"
   },
   "dependencies": {
     "@nuxt/content": "^3.17.0",

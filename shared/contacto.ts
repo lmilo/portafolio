@@ -15,8 +15,10 @@ export const esquemaContacto = z.object({
   asunto: z.enum(['empleo', 'proyecto', 'producto', 'otro']),
   mensaje: z.string().trim().min(20).max(2000),
   // Campo trampa: invisible para las personas, irresistible para los bots que
-  // rellenan todo lo que encuentran. Si viene con algo, se descarta el envío.
-  web: z.string().max(0).optional()
+  // rellenan todo lo que encuentran. Si viene con algo, el endpoint descarta el
+  // envío y responde 200: el esquema NO lo rechaza, porque un 400 le diría al
+  // bot que fue detectado.
+  web: z.string().max(200).optional()
 })
 
 export type DatosContacto = z.infer<typeof esquemaContacto>
