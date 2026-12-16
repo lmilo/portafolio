@@ -8,7 +8,7 @@ Portafolio bilingüe (ES/EN) de Camilo Rincón: siete casos de estudio de sistem
 
 ## Stack
 
-Nuxt 4 · Nuxt Content 3 · `@nuxtjs/i18n` · Tailwind CSS v4 · `@nuxtjs/seo` · TypeScript · pnpm · Netlify (formulario de contacto con nodemailer).
+Nuxt 4 · Nuxt Content 3 · `@nuxtjs/i18n` · Tailwind CSS v4 · `@nuxtjs/seo` · TypeScript · pnpm · Netlify.
 
 ## Correr en local
 
@@ -41,7 +41,7 @@ GitHub Actions corre `typecheck`, `verificar` y `build` en cada push y pull requ
 
 ## Deploy
 
-Netlify ejecuta `pnpm build` (ver `netlify.toml`). No uses `pnpm generate`: no empaqueta la función de `/api/contacto`. El formulario necesita las variables SMTP (`NUXT_SMTP_*`, `NUXT_CORREO_DESTINO`); sin ellas responde 503 y degrada al correo directo.
+Netlify ejecuta `pnpm build` (ver `netlify.toml`). El contacto es directo (correo y LinkedIn): no hay formulario ni variables de entorno que cargar.
 
 ## Licencia
 

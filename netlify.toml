@@ -1,7 +1,4 @@
-# `pnpm build`, NO `pnpm generate`. Con el preset netlify, `generate` fuerza un
-# prerender total y no empaqueta ninguna función: el formulario se quedaría sin
-# endpoint. `build` prerenderiza igual las páginas y además deja la función de
-# /api/contacto.
+# `pnpm build`, no `pnpm generate`: así estaba el despliegue y no se toca.
 [build]
   command = "pnpm build"
   publish = "dist"

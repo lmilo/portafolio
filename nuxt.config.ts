@@ -81,20 +81,8 @@ export default defineNuxtConfig({
 
   ogImage: { enabled: false },
 
-  // Secretos del formulario. Sin prefijo `public`: no salen al navegador.
-  runtimeConfig: {
-    smtpHost: '',
-    smtpPuerto: '587',
-    smtpUsuario: '',
-    smtpClave: '',
-    correoDestino: '',
-    // Dirección verificada en el proveedor. NO es el login SMTP.
-    correoRemitente: ''
-  },
-
-  // Las páginas se prerenderizan igual; el preset `netlify` es lo que además
-  // empaqueta /api/contacto como Netlify Function. Con un preset estático el
-  // formulario no tendría dónde enviarse.
+  // Las páginas se prerenderizan igual. El preset `netlify` se deja como estaba
+  // para no mover el despliegue.
   nitro: {
     preset: 'netlify',
     prerender: { crawlLinks: true, routes: ['/', '/en'] }

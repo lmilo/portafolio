@@ -118,7 +118,7 @@ const enProduccion = computed(() =>
           :to="localePath('/contacto')"
           class="pulsable mt-6 inline-flex border-acento-fg bg-acento-fg px-6 py-3 font-bold
                  text-acento shadow-suave"
-        >{{ t('contacto.abrirFormulario') }} →</NuxtLink>
+        >{{ t('contacto.ctaEscribir') }} →</NuxtLink>
       </div>
     </section>
   </div>

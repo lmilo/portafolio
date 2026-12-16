@@ -13,8 +13,7 @@
     "verificar:enlaces": "node scripts/verificar-enlaces.mjs",
     "verificar:contraste": "python3 scripts/contraste.py",
     "verificar:contenido": "node scripts/verificar-contenido.mjs",
-    "verificar:paginas": "node scripts/verificar-paginas.mjs",
-    "probar:contacto": "node scripts/probar-contacto.mjs"
+    "verificar:paginas": "node scripts/verificar-paginas.mjs"
   },
   "dependencies": {
     "@nuxt/content": "^3.17.0",
@@ -23,15 +22,12 @@
     "@nuxtjs/color-mode": "^4.2.0",
     "@nuxtjs/i18n": "^10.8.0",
     "@nuxtjs/seo": "^5.3.16",
-    "nodemailer": "^9.1.1",
     "nuxt": "^4.7.1",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1",
-    "zod": "^4.6.7"
+    "vue-router": "^5.6.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "@types/nodemailer": "^8.0.2",
     "better-sqlite3": "^13.2.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",

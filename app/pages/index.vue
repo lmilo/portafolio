@@ -175,7 +175,7 @@ const caminos = computed(() => [
       </div>
     </section>
 
-    <!-- CIERRE con el formulario a un clic. -->
+    <!-- CIERRE con la página de contacto a un clic. -->
     <section class="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
       <div class="revelar bloque bg-acento p-8 text-acento-fg md:p-12">
         <h2 class="fuente-display max-w-[16ch] text-[clamp(1.85rem,4.5vw,3rem)]">
@@ -188,7 +188,7 @@ const caminos = computed(() => [
             :to="localePath('/contacto')"
             class="pulsable border-acento-fg bg-acento-fg px-6 py-3 font-bold text-acento
                    shadow-suave"
-          >{{ t('contacto.abrirFormulario') }} →</NuxtLink>
+          >{{ t('contacto.ctaEscribir') }} →</NuxtLink>
           <a
             :href="`mailto:${perfil.correo}`"
             class="pulsable border-acento-fg bg-acento px-6 py-3 font-bold text-acento-fg
